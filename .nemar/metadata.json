@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "BCIT Speed Control",
-  "description": "The BCIT Speed Control dataset comprises extended time-on-task EEG recordings from subjects performing simulated driving tasks designed to assess fatigue-related performance changes. Participants completed two 45-minute driving conditions with varying levels of control responsibility while experiencing periodic vehicle perturbations. The dataset includes 64-channel EEG data plus 8 additional channels (4 EOG and 2 mastoid channels) recorded at 2048 Hz sampling rate, vehicle performance metrics, and behavioral measures of fatigue, providing a resource for investigating brain-behavior interactions and fatigue biomarkers in sustained attention tasks.",
-  "methods_description": "EEG data were acquired using BioSemi 64-channel systems (plus 8 additional channels including 4 eye and 2 mastoid channels) at 2048 Hz sampling rate. Subjects performed two counterbalanced Speed Control driving conditions (A: steering only with automatic speed control; B: steering and manual speed control) in a driving simulator (Real Time Technologies) with 900 Hz video refresh rate. Vehicle data were logged at 100 Hz. Participants completed a 10-15 minute practice session prior to the experimental task. Fatigue was assessed using Task-Induced Fatigue Scale (TIFS), Karolinska Sleepiness Scale (KSS), and Visual Analog Scale of Fatigue (VAS-F).",
+  "description": "This dataset contains EEG and vehicle performance data from the BCIT Speed Control study, designed to investigate driver fatigue during extended, simulated driving tasks. Subjects performed continuous driving under cruise-controlled and manual speed conditions while EEG, steering, and lane-position data were recorded to identify biomarkers of fatigue-related performance decline. The study builds on the related Baseline Driving paradigm and contrasts fatigued driving conditions with a non-fatigued calibration session.",
+  "methods_description": "EEG was recorded using a BioSemi 64+8 channel system (including eye and mastoid channels) at 2048 Hz sampling rate, while driving performance was captured via a Real Time Technologies driving simulator with a video refresh rate of 900 Hz and vehicle data logging at 100 Hz. Subjects performed two 45-minute driving conditions (Speed Control A and B), differing in whether the simulator or subject controlled speed, with counterbalanced order across participants. Lateral perturbing forces were periodically applied to the vehicle, requiring corrective steering responses, and subjective fatigue was assessed using standardized scales (TIFS, KSS, VAS-F).",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -22,40 +22,21 @@
       "term": "EEG"
     },
     {
-      "term": "fatigue"
+      "term": "Fatigue",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005221"
     },
     {
       "term": "driving simulation"
     },
     {
-      "term": "simulator"
-    },
-    {
-      "term": "sustained attention"
-    },
-    {
-      "term": "motor control"
+      "term": "steering performance"
     },
     {
       "term": "brain-behavior interaction"
     },
     {
-      "term": "vehicle control"
-    },
-    {
-      "term": "perturbation"
-    },
-    {
       "term": "biomarkers"
-    },
-    {
-      "term": "time-on-task"
-    },
-    {
-      "term": "performance metrics"
-    },
-    {
-      "term": "electrooculography"
     }
   ],
   "related_identifiers": [
@@ -95,11 +76,6 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on004122",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.1016/j.neuroimage.2017.02.057",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
@@ -107,32 +83,37 @@
     {
       "identifier": "10.3389/fnins.2014.00155",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.physbeh.2015.05.026",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1080/00222895.2014.959887",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.neuroimage.2019.116361",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.neuroimage.2019.116054",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.18112/openneuro.ds004122.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on004122",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
