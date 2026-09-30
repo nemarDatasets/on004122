@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BCIT Speed Control",
-  "description": "This dataset contains EEG and vehicle performance data from the BCIT Speed Control study, designed to investigate driver fatigue during extended, simulated driving tasks. Subjects performed continuous driving under cruise-controlled and manual speed conditions while EEG, steering, and lane-position data were recorded to identify biomarkers of fatigue-related performance decline. The study builds on the related Baseline Driving paradigm and contrasts fatigued driving conditions with a non-fatigued calibration session.",
-  "methods_description": "EEG was recorded using a BioSemi 64+8 channel system (including eye and mastoid channels) at 2048 Hz sampling rate, while driving performance was captured via a Real Time Technologies driving simulator with a video refresh rate of 900 Hz and vehicle data logging at 100 Hz. Subjects performed two 45-minute driving conditions (Speed Control A and B), differing in whether the simulator or subject controlled speed, with counterbalanced order across participants. Lateral perturbing forces were periodically applied to the vehicle, requiring corrective steering responses, and subjective fatigue was assessed using standardized scales (TIFS, KSS, VAS-F).",
+  "description": "EEG dataset from the Brain-Computer Interaction Technologies (BCIT) Speed Control study, in which participants performed extended, roughly 45-minute simulated driving sessions to assess fatigue-related changes in performance. Two conditions were compared: automatic constant speed with steering only (cruise) and manual control of both steering and speed. Lateral perturbations were applied to the vehicle, and the data support development of EEG-based biomarkers of driver fatigue alongside behavioral performance measures.",
+  "methods_description": "64-channel BioSemi EEG (plus 4 eye and 2 mastoid channels, 2048 Hz) was recorded during simulated driving (Real Time Technologies simulator with steering wheel and pedals; vehicle log at 100 Hz). After a 10-15 minute practice session, participants completed two counter-balanced 45-minute conditions (Speed Control A: steering only; Speed Control B: steering and speed) on a straight road with periodic lateral perturbation forces. Questionnaires (TIFS, KSS, VAS-F) were also collected, and eye tracking was acquired but is not included.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -22,21 +22,19 @@
       "term": "EEG"
     },
     {
-      "term": "Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005221"
-    },
-    {
       "term": "driving simulation"
     },
     {
-      "term": "steering performance"
+      "term": "fatigue"
     },
     {
-      "term": "brain-behavior interaction"
+      "term": "speed control"
     },
     {
-      "term": "biomarkers"
+      "term": "brain-computer interaction"
+    },
+    {
+      "term": "task performance"
     }
   ],
   "related_identifiers": [
@@ -78,7 +76,7 @@
     {
       "identifier": "10.1016/j.neuroimage.2017.02.057",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.3389/fnins.2014.00155",
@@ -127,7 +125,7 @@
     "eeg"
   ],
   "sizes": [
-    "38.8 GB (83 files)"
+    "36.16 GB (83 files)"
   ],
   "formats": [
     ".ipynb",
